@@ -25,3 +25,10 @@ alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 3. Select the chunk length in seconds.
 4. Edit the encoding settings. (You can save the settings by clicking on "Save Settings". Saving/Loading multiple presets is possible!)
 5. Click on "Start Encode".
+
+## Other Information:
+
+* NEAV1E has a resume feature, with which you can resume cancelled encodes. (unfinished chunks will be overwritten!)
+* If you press on cancel, the program will terminate ALL aomenc/rav1e/SVT-AV1 and ffmpeg processes. Don't press it if you have other encodes/instances running!
+* SVT-AV1 encoding is limited to one instance. This limitation can be overwritten in the program settings.
+* If you experience framelosses you may have a slightly corrupted video. Using the option "Reencode Lossless" might help with this issue. (Video will be reencoded - this may take a lot of disk space)
